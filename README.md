@@ -1,15 +1,16 @@
-# SCARA Robot | CAD Design & Concept Demonstration
+# SCARA Robot | CAD Design & Plotter Parts
 
 <p align="center">
   <img src="SCARA%20Robot%20Design%20Infographic.png" alt="SCARA Robot project design infographic" width="900">
 </p>
 
 <p align="center">
-  <strong>A CAD-focused SCARA robot project exploring a compact articulated arm concept for pick-and-place workflows.</strong>
+  <strong>A SolidWorks-based SCARA robot and plotter parts project, presented with CAD assets, a design overview, and a demonstration video.</strong>
 </p>
 
 <p align="center">
-  <a href="SCARA%20ROBOT.mp4">▶ View project demonstration</a> ·
+  <a href="SCARA%20ROBOT.mp4">▶ Project demonstration</a> ·
+  <a href="SCARA_Plotter_Parts.zip">Download SCARA plotter parts</a> ·
   <a href="docs/ASSEMBLY_GUIDE.md">Assembly guide</a> ·
   <a href="docs/DESIGN_NOTES.md">Design notes</a>
 </p>
@@ -18,20 +19,21 @@
 
 ## Project overview
 
-This repository documents a SCARA (Selective Compliance Assembly Robot Arm) concept, its available SolidWorks assembly, a visual design overview, and a short demonstration video.
+This repository documents a SCARA (Selective Compliance Assembly Robot Arm) design concept and its related plotter parts. It brings together the supplied SolidWorks assembly document, a compressed parts archive, a visual design overview, and a demonstration video.
 
-SCARA mechanisms are commonly used where fast, repeatable planar movement and vertical approach/retract motion are useful—for example, sorting, light assembly, and pick-and-place tasks. This repository presents the supplied project assets; it does not claim validated payload, repeatability, speed, or a completed production-ready controller.
+SCARA mechanisms are commonly used for planar positioning with a vertical approach/retract motion in applications such as light assembly and pick-and-place. The repository is a project record; measured payload, repeatability, speed, and production readiness are not claimed unless supported by future test evidence.
 
-## At a glance
+## Project snapshot
 
-| Item | Details |
+| Area | Available material |
 |---|---|
-| Project | SCARA Robot |
-| Design focus | Mechanical / robotic arm concept |
-| CAD | SOLIDWORKS assembly |
-| Actuation shown in project infographic | Two NEMA 17 stepper motors and one servo motor |
-| Related tools shown | SOLIDWORKS, Python, Arduino |
-| Repository status | Design files and visual demonstration shared |
+| Mechanical CAD | SolidWorks assembly document |
+| Additional CAD components | SCARA plotter parts ZIP archive |
+| Visual documentation | Project infographic |
+| Demonstration | MP4 video |
+| Engineering notes | Assembly guide and design/validation notes |
+
+The infographic identifies two NEMA 17 stepper motors, one servo motor, and SOLIDWORKS, Python, and Arduino as related tools/platforms. Exact motor models, driver electronics, wiring, and performance values should be verified against the actual design and hardware.
 
 ## Preview
 
@@ -43,48 +45,44 @@ SCARA mechanisms are commonly used where fast, repeatable planar movement and ve
 
 [Open or download the SCARA ROBOT.mp4 demonstration](SCARA%20ROBOT.mp4).
 
-GitHub may display video files differently depending on browser and device. If inline playback is unavailable, use the link to download the MP4.
-
 ## Repository contents
 
 | File | Purpose |
 |---|---|
-| [Assem1.SLDASM](Assem1.SLDASM) | SolidWorks assembly document |
+| [Assem1.SLDASM](Assem1.SLDASM) | Supplied SolidWorks assembly document |
+| [SCARA_Plotter_Parts.zip](SCARA_Plotter_Parts.zip) | Compressed archive of additional SCARA plotter parts |
 | [SCARA Robot Design Infographic.png](SCARA%20Robot%20Design%20Infographic.png) | Project overview image |
-| [SCARA ROBOT.mp4](SCARA%20ROBOT.mp4) | Demonstration video |
-| [docs/ASSEMBLY_GUIDE.md](docs/ASSEMBLY_GUIDE.md) | How to open and inspect the supplied CAD assembly |
-| [docs/DESIGN_NOTES.md](docs/DESIGN_NOTES.md) | Concept overview, known information, and validation checklist |
+| [SCARA ROBOT.mp4](SCARA%20ROBOT.mp4) | Project demonstration video |
+| [docs/ASSEMBLY_GUIDE.md](docs/ASSEMBLY_GUIDE.md) | CAD opening and reference troubleshooting |
+| [docs/DESIGN_NOTES.md](docs/DESIGN_NOTES.md) | Concept overview, kinematics background, and validation checklist |
 
-## Opening the CAD assembly
+## Getting the CAD files
 
-1. Download or clone this repository.
-2. Open `Assem1.SLDASM` in SOLIDWORKS.
-3. If SOLIDWORKS reports missing references, use **Find References** or **Pack and Go** from the original project source to collect the referenced part and subassembly files.
-4. Review the assembly configuration and rebuild status before using it for manufacturing or motion studies.
+1. Download the repository or download [SCARA_Plotter_Parts.zip](SCARA_Plotter_Parts.zip).
+2. Extract the ZIP archive into a dedicated project folder.
+3. Open the relevant SolidWorks assembly in SOLIDWORKS.
+4. If SOLIDWORKS reports missing references, use **Find References** to locate the component files.
+5. Rebuild the assembly and check for unresolved references or mate errors.
 
-**Important:** An assembly file can reference separate part files. This repository currently contains the supplied `.SLDASM` file, not a verified complete set of referenced `.SLDPRT` files. See the [assembly guide](docs/ASSEMBLY_GUIDE.md).
+**CAD handoff note:** The ZIP archive is listed as an uploaded parts package. Its internal file list and whether it contains every component referenced by `Assem1.SLDASM` have not been independently verified. Confirm that the archive contains all required parts and subassemblies before treating the CAD package as complete. See the [assembly guide](docs/ASSEMBLY_GUIDE.md).
 
 ## Engineering development roadmap
 
-The following are recommended next steps, not claims that these tasks are already complete:
+Recommended next steps—not claims of completed work:
 
-- [ ] Add all referenced SolidWorks part and subassembly files.
-- [ ] Publish an exploded view and a dimensioned drawing.
-- [ ] Document link lengths, joint limits, base dimensions, and end-effector geometry.
-- [ ] Define the forward and inverse kinematics model.
-- [ ] Specify motor drivers, power requirements, homing, and limit-switch strategy.
-- [ ] Implement and test coordinated joint motion.
-- [ ] Measure workspace, repeatability, payload, and cycle time.
-- [ ] Add a verified build video and test results.
+- [ ] Verify the ZIP contents and all assembly references.
+- [ ] Confirm the top-level assembly opens and rebuilds without missing files.
+- [ ] Add dimensioned drawings, an exploded view, and a bill of materials.
+- [ ] Document link lengths, joint limits, base dimensions, and tool geometry.
+- [ ] Define and validate forward and inverse kinematics using measured dimensions.
+- [ ] Document motor drivers, power requirements, homing, and limit-switch strategy.
+- [ ] Test coordinated motion and record workspace, repeatability, payload, and cycle time.
+- [ ] Add verified build photographs and test results.
 
 ## Technical documentation
 
 - [Assembly guide](docs/ASSEMBLY_GUIDE.md)
 - [Design notes and validation checklist](docs/DESIGN_NOTES.md)
-
-## Contributing / feedback
-
-Suggestions that improve the mechanical design, CAD completeness, kinematics, electronics, or documentation are welcome. Please include measurements, screenshots, or test evidence when proposing technical changes.
 
 ## Author
 
